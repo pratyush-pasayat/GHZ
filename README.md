@@ -20,4 +20,3 @@ A shot measures all three qubits once. Each individual bit looks random over man
 
 ## Sources and disclosure
 Quantum Computing Projects Handbook, Project 1, pages 1–3. Project Submission Guidelines, Quantum Computing Virtual Internship, sections 1–5. Software references include https://quantum.cloud.ibm.com/docs/en/api/qiskit/qiskit.primitives.StatevectorSampler and https://matplotlib.org/stable/ .
-OpenAI Codex generated the code and documentation, ran the reference simulation and created the presentation. Individual observations should reflect the intern's own experiments.
